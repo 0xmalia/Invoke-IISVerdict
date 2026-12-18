@@ -1,0 +1,5 @@
+# Local outputs
+*.zip
+*.sha256
+*.malware
+IISVerdict_Fleet_*/
